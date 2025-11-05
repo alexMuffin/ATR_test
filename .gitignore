@@ -43,3 +43,4 @@ checkpoints/
 *.bak
 .cache/
 
+"*.pt" 
