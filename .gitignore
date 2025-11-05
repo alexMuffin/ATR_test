@@ -1,0 +1,45 @@
+# ---- Python general ----
+__pycache__/
+*.py[cod]
+*.log
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ---- Virtual environments ----
+.env
+.env.*/
+venv/
+venv*/
+.env.bak/
+ENV/
+env/
+
+# ---- IDE and editor files ----
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ---- Jupyter / notebooks ----
+.ipynb_checkpoints/
+
+# ---- System files ----
+Thumbs.db
+.DS_Store
+
+# ---- Data / model artifacts (optional) ----
+data/
+models/
+outputs/
+checkpoints/
+
+# ---- Misc ----
+*.tmp
+*.bak
+.cache/
+
