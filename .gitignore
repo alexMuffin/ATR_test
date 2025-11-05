@@ -10,14 +10,23 @@ __pycache__/
 dist/
 build/
 
-# ---- Virtual environments ----
-.env
-.env.*/
+# Virtual environments
+.venv/
 venv/
-venv*/
-.env.bak/
 ENV/
 env/
+.env
+.env.*/
+env*/
+
+# Model files (AI/ML)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.h5
+*.joblib
+
 
 # ---- IDE and editor files ----
 .idea/
