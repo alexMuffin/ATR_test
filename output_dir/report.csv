@@ -1,0 +1,9 @@
+image_id,image_name,amount_spotted,percentages,avg_percentage,image_path,annotated_path
+1,blog-the-art-and-science-behind-tactical-concealment-hero.jpg,4,81.19;53.63;36.40;36.04,51.82,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\blog-the-art-and-science-behind-tactical-concealment-hero.jpg,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\blog-the-art-and-science-behind-tactical-concealment-hero_people.jpg
+2,camouflage-visual-deception-methods.jpg,5,100.00;100.00;49.14;47.40;31.79,65.67,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\camouflage-visual-deception-methods.jpg,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\camouflage-visual-deception-methods_people.jpg
+3,img.png,0,,0.0,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\img.png,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\img_people.png
+4,img2.png,0,,0.0,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\img2.png,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\img2_people.png
+5,lwir1.jpg,6,100.00;100.00;100.00;100.00;100.00;33.68,88.95,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\lwir1.jpg,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\lwir1_people.jpg
+6,lwir2.png,3,100.00;100.00;43.05,81.02,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\lwir2.png,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\lwir2_people.png
+7,lwir3.png,4,100.00;100.00;100.00;100.00,100.0,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\lwir3.png,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\lwir3_people.png
+8,simon-menner-camouflage-extended-1.jpeg,1,100.00,100.0,C:\Users\alexk\PycharmProjects\ATR_test\input_dir\simon-menner-camouflage-extended-1.jpeg,C:\Users\alexk\PycharmProjects\ATR_test\output_dir\annotated\simon-menner-camouflage-extended-1_people.jpeg
